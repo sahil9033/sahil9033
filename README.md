@@ -26,7 +26,7 @@
 <div align="center">
 
 <h2>🌐 CONTRIBUTION UNIVERSE · 3D</h2>
-<p><em>Every commit, stacked into a skyline.</em></p>
+<p><em>Every commit, stacked into a neon skyline.</em></p>
 
 <img src="https://raw.githubusercontent.com/sahil9033/sahil9033/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Rainbow Contribution Graph"/>
 
@@ -94,9 +94,11 @@ const sahil: Developer = {
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,2,5,30&height=6&width=100%"/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=sahil9033&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&icon_color=7c3aed&text_color=c9d1d9&rank_icon=github" width="100%"/>
-
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sahil9033&theme=tokyonight" width="100%"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=sahil9033&theme=tokyonight&hide_border=true&background=0d1117&ring=00d4ff&fire=7c3aed&currStreakLabel=00d4ff&sideLabels=00d4ff" width="100%"/>
 
 </td>
 </tr>
@@ -104,25 +106,13 @@ const sahil: Developer = {
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00d4ff,50:7c3aed,100:00d4ff&height=4&width=100%"/>
 
-<!-- ═══════════════════════════ TROPHIES ═══════════════════════════ -->
-
-<div align="center">
-
-<h2>🏆 TROPHY CABINET</h2>
-
-<img src="https://github-profile-trophy.vercel.app/?username=sahil9033&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" width="100%" alt="trophies"/>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7c3aed,50:00d4ff,100:7c3aed&height=4&width=100%"/>
-
 <!-- ═══════════════════════════ ARSENAL ═══════════════════════════ -->
 
 <div align="center">
 
 <h2>🛠️ TECHNICAL ARSENAL</h2>
 
-<img src="https://skillicons.dev/icons?i=ts,js,py,cpp,kotlin,nextjs,react,tailwind,nodejs,firebase,vercel,git,github,vscode,android,linux,figma,supabase&theme=dark&perline=9" width="100%" alt="skills"/>
+<img src="https://skillicons.dev/icons?i=ts,js,py,cpp,kotlin,nextjs,react,tailwind,nodejs,firebase,supabase,vercel,git,github,vscode,android,linux,figma&theme=dark&perline=9" width="100%" alt="skills"/>
 
 <br/><br/>
 
@@ -220,25 +210,17 @@ const sahil: Developer = {
 
 <h2>📊 GITHUB ANALYTICS</h2>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=sahil9033&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=00d4ff&icon_color=7c3aed&text_color=c9d1d9"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahil9033&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&text_color=c9d1d9"/>
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=sahil9033&theme=tokyonight&hide_border=true&background=0d1117&ring=00d4ff&fire=7c3aed&currStreakLabel=00d4ff&sideLabels=00d4ff"/>
-
-<br/><br/>
-
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sahil9033&theme=tokyonight" width="100%"/>
 
-<br/>
+<br/><br/>
 
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sahil9033&theme=tokyonight"/>
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sahil9033&theme=tokyonight&utcOffset=5.5"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sahil9033&theme=tokyonight"/>
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sahil9033&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00d4ff&line=7c3aed&point=ffffff&area=true" width="100%"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sahil9033&theme=tokyonight"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sahil9033&theme=tokyonight&utcOffset=5.5"/>
 
 </div>
 
