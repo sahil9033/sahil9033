@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="460" viewBox="0 0 1000 460" role="img" aria-labelledby="title desc">
+  <title id="title">Sahil Patil — Full-stack developer and AI builder</title>
+  <desc id="desc">Neo-brutalist poster with a yellow name panel, coral and lilac stickers, a moving build ticker, and a rotating geometric star.</desc>
+  <style>
+    text { font-family: 'Arial Black', Arial, Helvetica, sans-serif; fill: #171717; }
+    .mono { font-family: 'Courier New', monospace; font-weight: 700; }
+    .star { transform-box: fill-box; transform-origin: center; animation: turn 18s linear infinite; }
+    .sticker { animation: nudge 5s ease-in-out infinite; }
+    .cursor { animation: blink 1.4s steps(1,end) infinite; }
+    .ticker { animation: slide 18s linear infinite; }
+    @keyframes turn { to { transform: rotate(360deg); } }
+    @keyframes nudge { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+    @keyframes blink { 0%,70% { opacity: 1; } 71%,100% { opacity: 0; } }
+    @keyframes slide { to { transform: translateX(-540px); } }
+    @media (prefers-reduced-motion: reduce) { .star,.sticker,.cursor,.ticker { animation: none; } }
+  </style>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#171717" stroke-opacity=".12"/></pattern>
+    <clipPath id="ticker-clip"><rect x="4" y="398" width="992" height="58"/></clipPath>
+  </defs>
+  <rect x="3" y="3" width="994" height="454" fill="#f7f3e8" stroke="#171717" stroke-width="6"/>
+  <rect x="6" y="6" width="988" height="390" fill="url(#grid)"/>
+  <path d="M4 60H996" stroke="#171717" stroke-width="4"/>
+  <circle cx="29" cy="32" r="8" fill="#ff7466" stroke="#171717" stroke-width="3"/>
+  <circle cx="56" cy="32" r="8" fill="#ffdc44" stroke="#171717" stroke-width="3"/>
+  <circle cx="83" cy="32" r="8" fill="#b9a0ff" stroke="#171717" stroke-width="3"/>
+  <text x="116" y="39" class="mono" font-size="19">sahil9033 / build-mode</text>
+  <text x="960" y="39" text-anchor="end" class="mono" font-size="17">INDIA</text>
+  <rect x="44" y="101" width="681" height="189" fill="#171717"/>
+  <rect x="34" y="91" width="681" height="189" fill="#ffdc44" stroke="#171717" stroke-width="5"/>
+  <text x="58" y="126" class="mono" font-size="18">HELLO, I'M</text>
+  <text x="54" y="197" font-size="68" font-weight="900" letter-spacing="-3">SAHIL PATIL.</text>
+  <path d="M59 215H690" stroke="#171717" stroke-width="4"/>
+  <text x="59" y="251" class="mono" font-size="23">FULL-STACK DEVELOPER + AI BUILDER</text>
+  <g class="star">
+    <path d="M834 86L853 124L894 102L881 146L929 151L892 181L923 216L878 217L883 263L848 234L825 276L812 232L767 250L786 209L741 190L785 176L759 136L804 145L805 101L834 130Z" fill="#b9a0ff" stroke="#171717" stroke-width="5"/>
+    <circle cx="835" cy="183" r="25" fill="#f7f3e8" stroke="#171717" stroke-width="4"/>
+    <path d="M823 182L832 191L850 173" fill="none" stroke="#171717" stroke-width="5"/>
+  </g>
+  <text x="37" y="329" class="mono" font-size="22">AI-native ideas. Real-world products.</text>
+  <text x="37" y="364" class="mono" font-size="22">Ship. Learn. Make it better.</text>
+  <rect class="cursor" x="437" y="344" width="13" height="24" fill="#171717"/>
+  <g class="sticker">
+    <rect x="683" y="310" width="274" height="61" fill="#171717"/>
+    <rect x="676" y="303" width="274" height="61" fill="#ff7466" stroke="#171717" stroke-width="4"/>
+    <text x="813" y="341" text-anchor="middle" class="mono" font-size="21">LESS TALK. MORE BUILD.</text>
+  </g>
+  <rect x="4" y="398" width="992" height="58" fill="#171717"/>
+  <g clip-path="url(#ticker-clip)">
+    <g class="ticker" font-size="22" font-weight="700">
+      <text x="25" y="436" style="fill:#ffdc44">CODE / CREATE / ITERATE / REPEAT /</text>
+      <text x="565" y="436" style="fill:#ffdc44">CODE / CREATE / ITERATE / REPEAT /</text>
+      <text x="1105" y="436" style="fill:#ffdc44">CODE / CREATE / ITERATE / REPEAT /</text>
+    </g>
+  </g>
+</svg>
